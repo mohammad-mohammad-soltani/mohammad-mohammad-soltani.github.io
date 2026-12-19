@@ -1,0 +1,29 @@
+{
+  "name": "Mohammad Mohammad Soltani — Full-Stack Web Developer",
+  "short_name": "Mohammad Soltani",
+  "description": "Portfolio of Mohammad Mohammad Soltani, full-stack web developer building modern web platforms with PHP, Laravel, React, Next.js and AI.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f3efe6",
+  "theme_color": "#f3efe6",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -26,8 +26,8 @@ if (canvas && window.WebGLRenderingContext) {
   const camera = new THREE.PerspectiveCamera(58, 1, 0.1, 100);
   camera.position.z = 16;
 
-  const LIME = 0xd6ff3f;
-  const SOFT_LIME = 0x91a923;
+  const BLUE = 0x2747ff;
+  const CORAL = 0xff5a36;
   const isSmall = window.innerWidth < 768;
   const particleCount = isSmall ? 150 : 300;
   const nodeCount = isSmall ? 64 : 100;
@@ -57,13 +57,13 @@ if (canvas && window.WebGLRenderingContext) {
   const particleGeometry = new THREE.BufferGeometry();
   particleGeometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
   const particleMaterial = new THREE.PointsMaterial({
-    color: LIME,
+    color: BLUE,
     size: isSmall ? 0.11 : 0.14,
     transparent: true,
-    opacity: 0.62,
+    opacity: 0.5,
     depthWrite: false,
     sizeAttenuation: true,
-    blending: THREE.AdditiveBlending
+    blending: THREE.NormalBlending
   });
   const particles = new THREE.Points(particleGeometry, particleMaterial);
   scene.add(particles);
@@ -73,11 +73,11 @@ if (canvas && window.WebGLRenderingContext) {
   lineGeometry.setAttribute('position', new THREE.BufferAttribute(linePositions, 3));
   lineGeometry.setDrawRange(0, 0);
   const lineMaterial = new THREE.LineBasicMaterial({
-    color: SOFT_LIME,
+    color: CORAL,
     transparent: true,
-    opacity: 0.28,
+    opacity: 0.4,
     depthWrite: false,
-    blending: THREE.AdditiveBlending
+    blending: THREE.NormalBlending
   });
   const constellationLines = new THREE.LineSegments(lineGeometry, lineMaterial);
   scene.add(constellationLines);
@@ -90,7 +90,7 @@ if (canvas && window.WebGLRenderingContext) {
         transparent: true,
         opacity,
         depthWrite: false,
-        blending: THREE.AdditiveBlending
+        blending: THREE.NormalBlending
       })
     );
     geometry.dispose();
@@ -113,13 +113,13 @@ if (canvas && window.WebGLRenderingContext) {
       : kind === 'octa'
         ? new THREE.OctahedronGeometry(2.1, 1)
         : new THREE.IcosahedronGeometry(2.55, 1);
-    root.add(wireframe(geometry, LIME, 0.25));
+    root.add(wireframe(geometry, BLUE, 0.25));
 
-    const ringA = wireframe(new THREE.TorusGeometry(2.8, 0.012, 8, 64), SOFT_LIME, 0.38);
+    const ringA = wireframe(new THREE.TorusGeometry(2.8, 0.012, 8, 64), CORAL, 0.38);
     ringA.rotation.set(0.9, 0.25, 0.2);
     root.add(ringA);
 
-    const ringB = wireframe(new THREE.TorusGeometry(2.25, 0.009, 8, 64), LIME, 0.25);
+    const ringB = wireframe(new THREE.TorusGeometry(2.25, 0.009, 8, 64), BLUE, 0.25);
     ringB.rotation.set(-0.35, 0.8, 0.7);
     root.add(ringB);
 
@@ -136,12 +136,12 @@ if (canvas && window.WebGLRenderingContext) {
     }
     nodeGeometry.setAttribute('position', new THREE.Float32BufferAttribute(nodeData, 3));
     root.add(new THREE.Points(nodeGeometry, new THREE.PointsMaterial({
-      color: LIME,
+      color: BLUE,
       size: 0.1,
       transparent: true,
       opacity: 0.82,
       depthWrite: false,
-      blending: THREE.AdditiveBlending
+      blending: THREE.NormalBlending
     })));
 
     scene.add(root);
@@ -157,12 +157,12 @@ if (canvas && window.WebGLRenderingContext) {
   const halo = new THREE.Mesh(
     new THREE.RingGeometry(0.22, 0.25, 32),
     new THREE.MeshBasicMaterial({
-      color: LIME,
+      color: BLUE,
       transparent: true,
-      opacity: 0.62,
+      opacity: 0.5,
       side: THREE.DoubleSide,
       depthWrite: false,
-      blending: THREE.AdditiveBlending
+      blending: THREE.NormalBlending
     })
   );
   halo.position.z = 1;

@@ -1,9 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    <url>
-        <loc>https://mohammad-mohammad-soltani.github.io/</loc>
-        <lastmod>2026-11-23</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>1.0</priority>
-    </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://mohammad-mohammad-soltani.github.io/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mohammad-mohammad-soltani.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://mohammad-mohammad-soltani.github.io/fa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mohammad-mohammad-soltani.github.io/"/>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://mohammad-mohammad-soltani.github.io/assets/og-cover.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mohammad-mohammad-soltani.github.io/assets/projects/naghshman.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mohammad-mohammad-soltani.github.io/assets/projects/nabz-jahan.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mohammad-mohammad-soltani.github.io/assets/projects/fontwow.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mohammad-mohammad-soltani.github.io/assets/projects/claude-addon-tools.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mohammad-mohammad-soltani.github.io/assets/projects/timy.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mohammad-mohammad-soltani.github.io/assets/projects/naghshman-app.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mohammad-mohammad-soltani.github.io/fa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mohammad-mohammad-soltani.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://mohammad-mohammad-soltani.github.io/fa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mohammad-mohammad-soltani.github.io/"/>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://mohammad-mohammad-soltani.github.io/assets/og-cover-fa.jpg</image:loc>
+    </image:image>
+  </url>
 </urlset>
